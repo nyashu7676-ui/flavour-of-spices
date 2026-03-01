@@ -1,0 +1,136 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Lead generation website for 'Flavour of Spices', a cafe in Surathkal, Mangaluru, Karnataka. Mobile-first, dark background with gold accents. Goal: drive phone calls, WhatsApp inquiries, and table reservation form submissions. Four pages: Home, Menu, About, Contact.",
+  "architectural_notes": [
+    "Mobile-first design; dark background with gold accents; clean typography",
+    "Target keywords: best cafe in Surathkal, best pizza in Surathkal, cafe near NITK, family restaurant Mangaluru",
+    "Sticky Call Now and WhatsApp buttons required on mobile; tap-to-call enabled in header",
+    "Fast loading required (under 3 seconds); compress images; SSL enabled"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Hero food banner showing a vibrant spread of pizza, thick milkshakes, and noodles on a dark wooden table with warm dramatic lighting (hero-food-banner.dim_1200x600.png)\n- Cozy cafe interior with warm ambient lighting, dark walls, wooden furniture, and soft gold lighting accents (cafe-interior.dim_900x600.png)\n- Close-up of a colourful gourmet pizza with melted cheese and fresh toppings on a dark slate background (pizza-category.dim_400x300.png)\n- Chinese starter platter with momos, spring rolls, and crispy fried items on a dark plate with garnish (chinese-starters-category.dim_400x300.png)\n- Tall glass milkshake with whipped cream, caramel drizzle, and a colourful straw on a dark background (shakes-category.dim_400x300.png)\n- Bowl of noodles with vegetables and sauce, steam rising, dark background with warm lighting (noodles-category.dim_400x300.png)\n- Stacked gourmet burger with fresh vegetables and sauces on a wooden board, dark background (burgers-category.dim_400x300.png)\n- Glasses of fresh juice and mojito with mint and citrus garnishes on a dark marble surface (juice-mojito-category.dim_400x300.png)\n- Flavour of Spices text logo in gold lettering on a transparent/dark background with a subtle spice motif (fos-logo.dim_400x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-apply-a-dark-background-with-gold-accent-color-theme-throughout-the-entire-site-use-warm-rich-typography-no-clutter-consistent-gold-highlights-for-ctas-and-headings-and-a-design-that-feels-modern-warm-and-trustworthy-enforce-this-theme-consistently-across-all-pages",
+      "title": "Apply a dark background with gold accent color theme throughout the entire site. Use warm, rich typography (no clutter), consistent gold highlights for CTAs and headings, and a design that feels modern, warm, and trustworthy. Enforce this theme consistently across all pages.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-as-a-conversion-focused-landing-page-with-the-following-sections-in-order-1-hero-section-with-a-large-hero-food-image-headline-surathkal-s-favorite-cafe-for-shakes-pizza-chinese-subtext-affordable-fresh-family-friendly-and-three-cta-buttons-call-now-order-on-whatsapp-book-a-table-2-trust-section-displaying-4-6-star-rating-64-reviews-200-400-per-person-open-11-am-11-pm-all-days-3-popular-categories-preview-grid-showing-pizza-chinese-starters-noodles-pasta-burgers-wraps-shakes-mojitos-fresh-juice-ice-tea-each-with-a-view-full-menu-link-4-why-choose-us-section-listing-fresh-ingredients-affordable-pricing-family-friendly-ambience-fast-service-centrally-located-in-surathkal-5-google-reviews-section-showing-5-hardcoded-sample-reviews-with-name-star-rating-and-a-short-quote-6-final-cta-section-with-headline-hungry-call-now-or-reserve-your-table-and-large-call-now-and-book-a-table-buttons",
+      "title": "Build the Home page as a conversion-focused landing page with the following sections in order: (1) Hero section with a large hero food image, headline 'Surathkal's Favorite Cafe for Shakes, Pizza & Chinese', subtext 'Affordable. Fresh. Family Friendly.', and three CTA buttons: Call Now, Order on WhatsApp, Book a Table. (2) Trust section displaying: 4.6 Star Rating, 64+ Reviews, ₹200–400 Per Person, Open 11 AM – 11 PM All Days. (3) Popular Categories preview grid showing: Pizza, Chinese Starters, Noodles & Pasta, Burgers & Wraps, Shakes & Mojitos, Fresh Juice & Ice Tea — each with a 'View Full Menu' link. (4) Why Choose Us section listing: Fresh Ingredients, Affordable Pricing, Family-Friendly Ambience, Fast Service, Centrally Located in Surathkal. (5) Google Reviews section showing 5 hardcoded sample reviews with name, star rating, and a short quote. (6) Final CTA section with headline 'Hungry? Call Now or Reserve Your Table' and large Call Now and Book a Table buttons.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-menu-page-organized-by-food-category-categories-pizza-chinese-starters-continental-starters-fried-rice-noodles-pasta-burgers-wraps-shakes-mojitos-ice-tea-fresh-juice-luss-sip-fizzy-drinks-each-menu-item-must-display-item-name-price-a-veg-green-or-non-veg-red-badge-and-a-order-on-whatsapp-button-populate-each-category-with-representative-sample-items-and-prices-categories-should-be-navigable-via-sticky-or-scrollable-category-tabs",
+      "title": "Build the Menu page organized by food category. Categories: Pizza, Chinese Starters, Continental Starters, Fried Rice, Noodles, Pasta, Burgers, Wraps, Shakes, Mojitos, Ice Tea, Fresh Juice, Luss Sip, Fizzy Drinks. Each menu item must display: item name, price, a Veg (green) or Non-Veg (red) badge, and a 'Order on WhatsApp' button. Populate each category with representative sample items and prices. Categories should be navigable via sticky or scrollable category tabs.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-about-page-with-a-story-section-about-flavour-of-spices-written-warmly-about-a-local-cafe-in-surathkal-serving-shakes-pizza-and-chinese-food-a-mission-statement-a-local-focus-section-emphasizing-community-roots-near-nitk-and-mangaluru-placeholder-cafe-interior-photo-slots-and-an-optional-owner-message-section-with-a-warm-trustworthy-tone",
+      "title": "Build the About page with: a story section about Flavour of Spices (written warmly about a local cafe in Surathkal serving shakes, pizza, and Chinese food), a mission statement, a local focus section emphasizing community roots near NITK and Mangaluru, placeholder cafe interior photo slots, and an optional owner message section with a warm, trustworthy tone.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-page-with-a-clickable-phone-number-link-tel-a-whatsapp-chat-button-a-google-maps-embed-for-surathkal-mangaluru-karnataka-575014-the-full-address-business-hours-11-am-11-pm-daily-and-a-contact-form-with-fields-name-phone-message-and-a-submit-button-the-form-should-submit-to-the-backend-and-store-the-submission",
+      "title": "Build the Contact page with: a clickable phone number link (tel:), a WhatsApp chat button, a Google Maps embed for Surathkal, Mangaluru, Karnataka 575014, the full address, business hours (11 AM – 11 PM Daily), and a contact form with fields: Name, Phone, Message, and a Submit button. The form should submit to the backend and store the submission.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-site-wide-sticky-mobile-bottom-bar-with-two-buttons-call-now-tel-link-and-whatsapp-whatsapp-chat-link-this-bar-must-be-fixed-to-the-bottom-of-the-screen-and-visible-only-on-mobile-viewports-also-add-a-floating-whatsapp-button-bottom-right-corner-visible-on-all-viewports-and-all-pages",
+      "title": "Implement site-wide sticky mobile bottom bar with two buttons: 'Call Now' (tel: link) and 'WhatsApp' (WhatsApp chat link). This bar must be fixed to the bottom of the screen and visible only on mobile viewports. Also add a floating WhatsApp button (bottom-right corner) visible on all viewports and all pages.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-reserve-a-table-form-section-accessible-from-the-home-page-cta-and-as-a-standalone-modal-or-section-fields-name-phone-date-time-number-of-guests-and-a-submit-button-submitted-reservations-should-be-stored-in-the-backend",
+      "title": "Add a 'Reserve a Table' form section accessible from the Home page CTA and as a standalone modal or section. Fields: Name, Phone, Date, Time, Number of Guests, and a Submit button. Submitted reservations should be stored in the backend.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-site-navigation-header-with-the-flavour-of-spices-logo-name-links-to-home-menu-about-contact-pages-and-a-clickable-phone-number-the-header-must-be-responsive-and-collapse-to-a-hamburger-menu-on-mobile",
+      "title": "Implement a site navigation header with the Flavour of Spices logo/name, links to Home, Menu, About, Contact pages, and a clickable phone number. The header must be responsive and collapse to a hamburger menu on mobile.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-seo-meta-tags-to-each-page-optimized-page-title-meta-description-and-relevant-keywords-targeting-best-cafe-in-surathkal-best-pizza-in-surathkal-chinese-restaurant-surathkal-cafe-near-nitk-family-restaurant-in-mangaluru-include-a-localbusiness-json-ld-schema-markup-block-on-the-home-page-with-name-address-phone-hours-and-price-range-all-food-images-must-have-descriptive-alt-tags",
+      "title": "Add SEO meta tags to each page: optimized page title, meta description, and relevant keywords targeting: 'best cafe in Surathkal', 'best pizza in Surathkal', 'Chinese restaurant Surathkal', 'cafe near NITK', 'family restaurant in Mangaluru'. Include a LocalBusiness JSON-LD schema markup block on the Home page with name, address, phone, hours, and price range. All food images must have descriptive ALT tags.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Home page with hero section, trust badges, popular categories preview, Why Choose Us, Google reviews, and CTA buttons (Call Now, WhatsApp, Book a Table)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Menu page organized by category (Pizza, Chinese, Noodles, Burgers, Shakes, etc.) with item name, price, veg/non-veg badge, and WhatsApp order button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "About page with cafe story, mission, local focus, and optional owner message",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Contact page with clickable phone, WhatsApp button, Google Maps embed, address, business hours, and contact form",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Sticky mobile bottom bar with Call Now and WhatsApp buttons, plus floating WhatsApp button site-wide",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Reserve Table form as a conversion element on the site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "On-page SEO: optimized H1/H2, meta title/description, LocalBusiness schema markup, ALT tags for food photos",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Flavour of Spices",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

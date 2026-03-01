@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH dark-background/gold-accent design system, Google Fonts import for Playfair Display and Inter, and utility classes for gold colors, gradients, and surface tokens.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with Playfair Display/Inter font families, gold color tokens, surface colors, gold box shadows, and fade-in animation.",
+  "frontend/src/hooks/useQueries.ts": "React Query mutation hooks for submitting reservations and contact messages to the Motoko backend.",
+  "frontend/src/App.tsx": "Root app component with TanStack Router setup, four routes (Home, Menu, About, Contact), and persistent layout with Header, Footer, MobileBottomBar, and FloatingWhatsAppButton.",
+  "frontend/src/components/Header.tsx": "Responsive sticky header with logo, desktop navigation links, clickable phone number, and mobile hamburger menu with animated overlay.",
+  "frontend/src/components/Footer.tsx": "Site footer with brand info, quick links, contact details, social icons, WhatsApp CTA, copyright, and caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/MobileBottomBar.tsx": "Fixed mobile-only bottom bar with full-width Call Now (gold) and WhatsApp (green) action buttons.",
+  "frontend/src/components/FloatingWhatsAppButton.tsx": "Circular floating WhatsApp button fixed to bottom-right, visible on all screen sizes with hover scale animation.",
+  "frontend/src/components/ReserveTableForm.tsx": "Table reservation form with Name, Phone, Date, Time, Guests fields that submits to the backend and shows a success confirmation.",
+  "frontend/src/pages/Home.tsx": "Conversion-focused home page with hero section, trust badges, category grid, Why Choose Us, Google reviews, final CTA, and a Reserve Table dialog.",
+  "frontend/src/pages/Menu.tsx": "Full menu page with 14 food categories, sticky scrollable category tabs, veg/non-veg badges, prices, and per-item WhatsApp order buttons.",
+  "frontend/src/pages/About.tsx": "About page with cafe story, mission statement, community focus cards, owner quote, and CTA buttons linking to phone, WhatsApp, and menu.",
+  "frontend/src/pages/Contact.tsx": "Contact page with clickable phone/WhatsApp links, Google Maps embed, address/hours info, and a contact form that submits to the backend."
+}

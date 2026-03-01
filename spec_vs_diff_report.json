@@ -1,0 +1,68 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-03-01T04:06:12.189Z",
+  "summary": "The diff implements the majority of requirements well: dark/gold theme, all four pages (Home, Menu, About, Contact), backend Motoko actor for reservations and messages, navigation header with hamburger menu, mobile bottom bar, floating WhatsApp button, SEO meta tags per page. A few gaps and hallucinated features are identified.",
+  "missing_requirements": [
+    {
+      "id": "REQ-9",
+      "requirement": "Include a LocalBusiness JSON-LD schema markup block on the Home page with name, address, phone, hours, and price range.",
+      "reason": "The Home.tsx file is truncated and file summaries do not mention JSON-LD schema injection. No evidence of a script type='application/ld+json' block being added to the Home page is visible in any diff files.",
+      "evidence": [
+        "frontend/src/pages/Home.tsx",
+        "frontend/index.html"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "requirement": "Each page must have meta keywords tags targeting 'best cafe in Surathkal', 'best pizza in Surathkal', 'Chinese restaurant Surathkal', 'cafe near NITK', 'family restaurant in Mangaluru'.",
+      "reason": "Pages set meta description tags via useEffect, but no evidence of meta keywords tags being added to any page is present in the diff.",
+      "evidence": [
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/pages/About.tsx",
+        "frontend/src/pages/Contact.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Social media links for Instagram and Facebook added to the footer with placeholder href values.",
+      "reason": "The build request does not mention any social media links or social media presence on the site. These were added without being requested.",
+      "evidence": [
+        "frontend/src/components/Footer.tsx"
+      ]
+    },
+    {
+      "description": "A caffeine.ai attribution referral link with UTM tracking parameters added to the footer.",
+      "reason": "The build request does not request any third-party attribution links or UTM tracking in the footer.",
+      "evidence": [
+        "frontend/src/components/Footer.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.72,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/FloatingWhatsAppButton.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/MobileBottomBar.tsx",
+    "frontend/src/components/ReserveTableForm.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/About.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/Menu.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

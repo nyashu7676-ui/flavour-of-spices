@@ -1,0 +1,236 @@
+{
+  "kind": "build_request",
+  "title": "Flavour of Spices – Lead Generation Website",
+  "projectName": "Flavour of Spices",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Apply a dark background with gold accent color theme throughout the entire site. Use warm, rich typography (no clutter), consistent gold highlights for CTAs and headings, and a design that feels modern, warm, and trustworthy. Enforce this theme consistently across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Dark background with gold accents (match menu aesthetic)",
+          "Clean typography (no clutter)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Background is dark (near-black or deep charcoal) site-wide",
+        "Gold accents used for buttons, headings, and highlights",
+        "Typography is clean and readable",
+        "Theme is consistent across all four pages"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build the Home page as a conversion-focused landing page with the following sections in order: (1) Hero section with a large hero food image, headline 'Surathkal's Favorite Cafe for Shakes, Pizza & Chinese', subtext 'Affordable. Fresh. Family Friendly.', and three CTA buttons: Call Now, Order on WhatsApp, Book a Table. (2) Trust section displaying: 4.6 Star Rating, 64+ Reviews, ₹200–400 Per Person, Open 11 AM – 11 PM All Days. (3) Popular Categories preview grid showing: Pizza, Chinese Starters, Noodles & Pasta, Burgers & Wraps, Shakes & Mojitos, Fresh Juice & Ice Tea — each with a 'View Full Menu' link. (4) Why Choose Us section listing: Fresh Ingredients, Affordable Pricing, Family-Friendly Ambience, Fast Service, Centrally Located in Surathkal. (5) Google Reviews section showing 5 hardcoded sample reviews with name, star rating, and a short quote. (6) Final CTA section with headline 'Hungry? Call Now or Reserve Your Table' and large Call Now and Book a Table buttons.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hero Section",
+          "Trust Section",
+          "Popular Categories Preview",
+          "Why Choose Us",
+          "Google Reviews Section",
+          "CTA Section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 6 sections render correctly on the Home page",
+        "Hero image, headline, subtext, and 3 CTA buttons are visible",
+        "Trust badges show correct figures",
+        "Popular categories grid renders with 'View Full Menu' links",
+        "Why Choose Us lists all 5 points",
+        "5 sample reviews show name, stars, and quote",
+        "Final CTA section shows large Call Now and Book a Table buttons"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build the Menu page organized by food category. Categories: Pizza, Chinese Starters, Continental Starters, Fried Rice, Noodles, Pasta, Burgers, Wraps, Shakes, Mojitos, Ice Tea, Fresh Juice, Luss Sip, Fizzy Drinks. Each menu item must display: item name, price, a Veg (green) or Non-Veg (red) badge, and a 'Order on WhatsApp' button. Populate each category with representative sample items and prices. Categories should be navigable via sticky or scrollable category tabs.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Menu Page",
+          "Item name",
+          "Price",
+          "Veg / Non-veg badge",
+          "Add WhatsApp Order Button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 14 categories are displayed",
+        "Each item shows name, price, veg/non-veg badge, and WhatsApp order button",
+        "Veg badge is green, Non-Veg badge is red",
+        "Category navigation allows jumping to each section",
+        "WhatsApp order button opens a WhatsApp chat link"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build the About page with: a story section about Flavour of Spices (written warmly about a local cafe in Surathkal serving shakes, pizza, and Chinese food), a mission statement, a local focus section emphasizing community roots near NITK and Mangaluru, placeholder cafe interior photo slots, and an optional owner message section with a warm, trustworthy tone.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Story of Flavour of Spices",
+          "Mission",
+          "Local focus",
+          "Owner message (optional for trust)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About page renders with story, mission, and local focus sections",
+        "Owner message section is present",
+        "Interior photo placeholders are shown using generated images"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build the Contact page with: a clickable phone number link (tel:), a WhatsApp chat button, a Google Maps embed for Surathkal, Mangaluru, Karnataka 575014, the full address, business hours (11 AM – 11 PM Daily), and a contact form with fields: Name, Phone, Message, and a Submit button. The form should submit to the backend and store the submission.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Clickable phone number",
+          "WhatsApp chat button",
+          "Google Maps embed",
+          "Full address: Surathkal, Mangaluru, Karnataka 575014",
+          "Business hours (11 AM – 11 PM Daily)",
+          "Contact form"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Phone number is a clickable tel: link",
+        "WhatsApp button opens a WhatsApp chat",
+        "Google Maps embed renders for the Surathkal address",
+        "Address and business hours are displayed",
+        "Contact form accepts Name, Phone, Message and submits successfully",
+        "Submitted form data is stored in the backend"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement site-wide sticky mobile bottom bar with two buttons: 'Call Now' (tel: link) and 'WhatsApp' (WhatsApp chat link). This bar must be fixed to the bottom of the screen and visible only on mobile viewports. Also add a floating WhatsApp button (bottom-right corner) visible on all viewports and all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Sticky bottom bar (Mobile): Call Now, WhatsApp",
+          "Floating WhatsApp button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sticky bottom bar is fixed to the bottom on mobile screens",
+        "Sticky bar contains 'Call Now' and 'WhatsApp' buttons",
+        "Call Now button triggers a tel: call",
+        "WhatsApp button opens a WhatsApp chat",
+        "Floating WhatsApp button appears on all pages and all screen sizes at bottom-right"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add a 'Reserve a Table' form section accessible from the Home page CTA and as a standalone modal or section. Fields: Name, Phone, Date, Time, Number of Guests, and a Submit button. Submitted reservations should be stored in the backend.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Reserve Table form",
+          "Book a Table"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Reserve Table form has Name, Phone, Date, Time, Guests fields",
+        "Form can be triggered from Home page CTA button",
+        "Submitted reservation data is saved in the backend",
+        "User receives a success confirmation message after submitting"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Implement a site navigation header with the Flavour of Spices logo/name, links to Home, Menu, About, Contact pages, and a clickable phone number. The header must be responsive and collapse to a hamburger menu on mobile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Clickable phone in header"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header shows brand name and navigation links",
+        "Phone number in header is a clickable tel: link",
+        "On mobile, navigation collapses into a hamburger menu",
+        "Navigation is consistent across all pages"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add SEO meta tags to each page: optimized page title, meta description, and relevant keywords targeting: 'best cafe in Surathkal', 'best pizza in Surathkal', 'Chinese restaurant Surathkal', 'cafe near NITK', 'family restaurant in Mangaluru'. Include a LocalBusiness JSON-LD schema markup block on the Home page with name, address, phone, hours, and price range. All food images must have descriptive ALT tags.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Optimized H1, H2",
+          "Meta title & description",
+          "Schema markup (LocalBusiness)",
+          "ALT tags for food photos"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Each page has a unique meta title and description",
+        "Target keywords appear in relevant headings and meta tags",
+        "LocalBusiness JSON-LD schema is present on the Home page",
+        "All food images have descriptive alt attributes"
+      ]
+    }
+  ],
+  "constraints": [
+    "Phone number and WhatsApp links must use real-looking placeholder values (can be updated later)",
+    "Google Maps embed should target Surathkal, Mangaluru, Karnataka 575014",
+    "Do not integrate third-party analytics (Google Analytics, Search Console) — these are outside platform capabilities",
+    "No external CMS or WordPress — use React frontend with Motoko backend"
+  ],
+  "nonGoals": [
+    "Real-time order processing or payment gateway integration",
+    "Google Analytics or Search Console integration (not supported)",
+    "Automated SMS or email notifications on form submission",
+    "Dynamic Google Reviews API integration (use hardcoded sample reviews)",
+    "Multi-language support",
+    "Exit-intent popup"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero food banner showing a vibrant spread of pizza, thick milkshakes, and noodles on a dark wooden table with warm dramatic lighting (hero-food-banner.dim_1200x600.png)",
+      "Cozy cafe interior with warm ambient lighting, dark walls, wooden furniture, and soft gold lighting accents (cafe-interior.dim_900x600.png)",
+      "Close-up of a colourful gourmet pizza with melted cheese and fresh toppings on a dark slate background (pizza-category.dim_400x300.png)",
+      "Chinese starter platter with momos, spring rolls, and crispy fried items on a dark plate with garnish (chinese-starters-category.dim_400x300.png)",
+      "Tall glass milkshake with whipped cream, caramel drizzle, and a colourful straw on a dark background (shakes-category.dim_400x300.png)",
+      "Bowl of noodles with vegetables and sauce, steam rising, dark background with warm lighting (noodles-category.dim_400x300.png)",
+      "Stacked gourmet burger with fresh vegetables and sauces on a wooden board, dark background (burgers-category.dim_400x300.png)",
+      "Glasses of fresh juice and mojito with mint and citrus garnishes on a dark marble surface (juice-mojito-category.dim_400x300.png)",
+      "Flavour of Spices text logo in gold lettering on a transparent/dark background with a subtle spice motif (fos-logo.dim_400x200.png)"
+    ],
+    "edits": []
+  }
+}

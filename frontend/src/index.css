@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Dark background palette */
+    --background: 0.12 0.005 60;
+    --foreground: 0.95 0.01 80;
+
+    --card: 0.16 0.006 60;
+    --card-foreground: 0.95 0.01 80;
+
+    --popover: 0.18 0.006 60;
+    --popover-foreground: 0.95 0.01 80;
+
+    /* Gold accent */
+    --primary: 0.78 0.12 75;
+    --primary-foreground: 0.12 0.005 60;
+
+    --secondary: 0.22 0.008 60;
+    --secondary-foreground: 0.95 0.01 80;
+
+    --muted: 0.20 0.006 60;
+    --muted-foreground: 0.60 0.01 80;
+
+    --accent: 0.78 0.12 75;
+    --accent-foreground: 0.12 0.005 60;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.28 0.008 60;
+    --input: 0.22 0.008 60;
+    --ring: 0.78 0.12 75;
+
+    --gold: 0.78 0.12 75;
+    --gold-light: 0.88 0.10 80;
+    --gold-dark: 0.62 0.14 70;
+
+    --surface: 0.16 0.006 60;
+    --surface-raised: 0.20 0.007 60;
+
+    --chart-1: 0.78 0.12 75;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.14 0.005 60;
+    --sidebar-foreground: 0.95 0.01 80;
+    --sidebar-primary: 0.78 0.12 75;
+    --sidebar-primary-foreground: 0.12 0.005 60;
+    --sidebar-accent: 0.20 0.007 60;
+    --sidebar-accent-foreground: 0.95 0.01 80;
+    --sidebar-border: 0.28 0.008 60;
+    --sidebar-ring: 0.78 0.12 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+  .bg-gold {
+    background-color: oklch(var(--gold));
+  }
+  .border-gold {
+    border-color: oklch(var(--gold));
+  }
+  .text-gold-light {
+    color: oklch(var(--gold-light));
+  }
+  .bg-surface {
+    background-color: oklch(var(--surface));
+  }
+  .bg-surface-raised {
+    background-color: oklch(var(--surface-raised));
+  }
+  .gold-gradient {
+    background: linear-gradient(135deg, oklch(0.78 0.12 75), oklch(0.88 0.10 80), oklch(0.62 0.14 70));
+  }
+  .gold-text-gradient {
+    background: linear-gradient(135deg, oklch(0.78 0.12 75), oklch(0.92 0.08 82));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .section-divider {
+    border-top: 1px solid oklch(var(--border));
+  }
+}

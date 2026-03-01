@@ -1,0 +1,179 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-apply-a-dark-background-with-gold-accent-color-theme-throughout-the-entire-site-use-warm-rich-typography-no-clutter-consistent-gold-highlights-for-ctas-and-headings-and-a-design-that-feels-modern-warm-and-trustworthy-enforce-this-theme-consistently-across-all-pages",
+      "featureTitle": "Apply a dark background with gold accent color theme throughout the entire site. Use warm, rich typography (no clutter), consistent gold highlights for CTAs and headings, and a design that feels modern, warm, and trustworthy. Enforce this theme consistently across all pages.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-home-page-as-a-conversion-focused-landing-page-with-the-following-sections-in-order-1-hero-section-with-a-large-hero-food-image-headline-surathkal-s-favorite-cafe-for-shakes-pizza-chinese-subtext-affordable-fresh-family-friendly-and-three-cta-buttons-call-now-order-on-whatsapp-book-a-table-2-trust-section-displaying-4-6-star-rating-64-reviews-200-400-per-person-open-11-am-11-pm-all-days-3-popular-categories-preview-grid-showing-pizza-chinese-starters-noodles-pasta-burgers-wraps-shakes-mojitos-fresh-juice-ice-tea-each-with-a-view-full-menu-link-4-why-choose-us-section-listing-fresh-ingredients-affordable-pricing-family-friendly-ambience-fast-service-centrally-located-in-surathkal-5-google-reviews-section-showing-5-hardcoded-sample-reviews-with-name-star-rating-and-a-short-quote-6-final-cta-section-with-headline-hungry-call-now-or-reserve-your-table-and-large-call-now-and-book-a-table-buttons",
+      "featureTitle": "Build the Home page as a conversion-focused landing page with the following sections in order: (1) Hero section with a large hero food image, headline 'Surathkal's Favorite Cafe for Shakes, Pizza & Chinese', subtext 'Affordable. Fresh. Family Friendly.', and three CTA buttons: Call Now, Order on WhatsApp, Book a Table. (2) Trust section displaying: 4.6 Star Rating, 64+ Reviews, ₹200–400 Per Person, Open 11 AM – 11 PM All Days. (3) Popular Categories preview grid showing: Pizza, Chinese Starters, Noodles & Pasta, Burgers & Wraps, Shakes & Mojitos, Fresh Juice & Ice Tea — each with a 'View Full Menu' link. (4) Why Choose Us section listing: Fresh Ingredients, Affordable Pricing, Family-Friendly Ambience, Fast Service, Centrally Located in Surathkal. (5) Google Reviews section showing 5 hardcoded sample reviews with name, star rating, and a short quote. (6) Final CTA section with headline 'Hungry? Call Now or Reserve Your Table' and large Call Now and Book a Table buttons.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-menu-page-organized-by-food-category-categories-pizza-chinese-starters-continental-starters-fried-rice-noodles-pasta-burgers-wraps-shakes-mojitos-ice-tea-fresh-juice-luss-sip-fizzy-drinks-each-menu-item-must-display-item-name-price-a-veg-green-or-non-veg-red-badge-and-a-order-on-whatsapp-button-populate-each-category-with-representative-sample-items-and-prices-categories-should-be-navigable-via-sticky-or-scrollable-category-tabs",
+      "featureTitle": "Build the Menu page organized by food category. Categories: Pizza, Chinese Starters, Continental Starters, Fried Rice, Noodles, Pasta, Burgers, Wraps, Shakes, Mojitos, Ice Tea, Fresh Juice, Luss Sip, Fizzy Drinks. Each menu item must display: item name, price, a Veg (green) or Non-Veg (red) badge, and a 'Order on WhatsApp' button. Populate each category with representative sample items and prices. Categories should be navigable via sticky or scrollable category tabs.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Menu.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-about-page-with-a-story-section-about-flavour-of-spices-written-warmly-about-a-local-cafe-in-surathkal-serving-shakes-pizza-and-chinese-food-a-mission-statement-a-local-focus-section-emphasizing-community-roots-near-nitk-and-mangaluru-placeholder-cafe-interior-photo-slots-and-an-optional-owner-message-section-with-a-warm-trustworthy-tone",
+      "featureTitle": "Build the About page with: a story section about Flavour of Spices (written warmly about a local cafe in Surathkal serving shakes, pizza, and Chinese food), a mission statement, a local focus section emphasizing community roots near NITK and Mangaluru, placeholder cafe interior photo slots, and an optional owner message section with a warm, trustworthy tone.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/About.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-the-contact-page-with-a-clickable-phone-number-link-tel-a-whatsapp-chat-button-a-google-maps-embed-for-surathkal-mangaluru-karnataka-575014-the-full-address-business-hours-11-am-11-pm-daily-and-a-contact-form-with-fields-name-phone-message-and-a-submit-button-the-form-should-submit-to-the-backend-and-store-the-submission",
+      "featureTitle": "Build the Contact page with: a clickable phone number link (tel:), a WhatsApp chat button, a Google Maps embed for Surathkal, Mangaluru, Karnataka 575014, the full address, business hours (11 AM – 11 PM Daily), and a contact form with fields: Name, Phone, Message, and a Submit button. The form should submit to the backend and store the submission.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-site-wide-sticky-mobile-bottom-bar-with-two-buttons-call-now-tel-link-and-whatsapp-whatsapp-chat-link-this-bar-must-be-fixed-to-the-bottom-of-the-screen-and-visible-only-on-mobile-viewports-also-add-a-floating-whatsapp-button-bottom-right-corner-visible-on-all-viewports-and-all-pages",
+      "featureTitle": "Implement site-wide sticky mobile bottom bar with two buttons: 'Call Now' (tel: link) and 'WhatsApp' (WhatsApp chat link). This bar must be fixed to the bottom of the screen and visible only on mobile viewports. Also add a floating WhatsApp button (bottom-right corner) visible on all viewports and all pages.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/FloatingWhatsAppButton.tsx",
+        "frontend/src/components/MobileBottomBar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-reserve-a-table-form-section-accessible-from-the-home-page-cta-and-as-a-standalone-modal-or-section-fields-name-phone-date-time-number-of-guests-and-a-submit-button-submitted-reservations-should-be-stored-in-the-backend",
+      "featureTitle": "Add a 'Reserve a Table' form section accessible from the Home page CTA and as a standalone modal or section. Fields: Name, Phone, Date, Time, Number of Guests, and a Submit button. Submitted reservations should be stored in the backend.",
+      "files": [
+        "frontend/src/components/ReserveTableForm.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-site-navigation-header-with-the-flavour-of-spices-logo-name-links-to-home-menu-about-contact-pages-and-a-clickable-phone-number-the-header-must-be-responsive-and-collapse-to-a-hamburger-menu-on-mobile",
+      "featureTitle": "Implement a site navigation header with the Flavour of Spices logo/name, links to Home, Menu, About, Contact pages, and a clickable phone number. The header must be responsive and collapse to a hamburger menu on mobile.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-seo-meta-tags-to-each-page-optimized-page-title-meta-description-and-relevant-keywords-targeting-best-cafe-in-surathkal-best-pizza-in-surathkal-chinese-restaurant-surathkal-cafe-near-nitk-family-restaurant-in-mangaluru-include-a-localbusiness-json-ld-schema-markup-block-on-the-home-page-with-name-address-phone-hours-and-price-range-all-food-images-must-have-descriptive-alt-tags",
+      "featureTitle": "Add SEO meta tags to each page: optimized page title, meta description, and relevant keywords targeting: 'best cafe in Surathkal', 'best pizza in Surathkal', 'Chinese restaurant Surathkal', 'cafe near NITK', 'family restaurant in Mangaluru'. Include a LocalBusiness JSON-LD schema markup block on the Home page with name, address, phone, hours, and price range. All food images must have descriptive ALT tags.",
+      "files": [
+        "frontend/src/pages/About.tsx",
+        "frontend/src/pages/Contact.tsx",
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/pages/Menu.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

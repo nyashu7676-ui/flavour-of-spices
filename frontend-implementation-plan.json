@@ -1,0 +1,226 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Flavour of Spices – Lead Generation Website Frontend",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Apply dark background with gold accent theme site-wide using global styles and Tailwind configuration",
+      "acceptanceCriteria": [
+        "Background is dark (near-black or deep charcoal) site-wide",
+        "Gold accents used for buttons, headings, and highlights",
+        "Typography is clean and readable",
+        "Theme is consistent across all four pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add CSS custom properties for dark background colors (near-black/charcoal), gold accent color (#D4AF37 or similar), and base typography styles. Apply these as global defaults using the :root selector and body styles."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme to include custom colors: 'darkBg' for the dark background, 'goldAccent' for CTAs and highlights, and configure default text color to ensure readability on dark backgrounds. Set default background color to darkBg."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build conversion-focused Home page with hero, trust badges, popular categories preview, why choose us, reviews, and final CTA sections",
+      "acceptanceCriteria": [
+        "All 6 sections render correctly on the Home page",
+        "Hero image, headline, subtext, and 3 CTA buttons are visible",
+        "Trust badges show correct figures",
+        "Popular categories grid renders with 'View Full Menu' links",
+        "Why Choose Us lists all 5 points",
+        "5 sample reviews show name, stars, and quote",
+        "Final CTA section shows large Call Now and Book a Table buttons"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create the Home page component with six sections in order: (1) Hero section displaying the generated image frontend/public/assets/generated/hero-food-banner.dim_1200x600.png, headline 'Surathkal's Favorite Cafe for Shakes, Pizza & Chinese', subtext 'Affordable. Fresh. Family Friendly.', and three CTA buttons (Call Now, Order on WhatsApp, Book a Table). (2) Trust section with 4.6 Star Rating, 64+ Reviews, ₹200–400 Per Person, Open 11 AM – 11 PM All Days. (3) Popular Categories preview grid with six category cards (Pizza, Chinese Starters, Noodles & Pasta, Burgers & Wraps, Shakes & Mojitos, Fresh Juice & Ice Tea), each with a 'View Full Menu' link pointing to /menu. (4) Why Choose Us section listing: Fresh Ingredients, Affordable Pricing, Family-Friendly Ambience, Fast Service, Centrally Located in Surathkal. (5) Google Reviews section with 5 hardcoded sample reviews showing name, star rating (1-5 stars), and a short quote. (6) Final CTA section with headline 'Hungry? Call Now or Reserve Your Table' and large Call Now and Book a Table buttons. Use gold accent colors for all CTAs and headings."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and register the Home page component. Add a route for '/' that renders the Home component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build Menu page organized by 14 food categories with item name, price, veg/non-veg badge, and WhatsApp order button",
+      "acceptanceCriteria": [
+        "All 14 categories are displayed",
+        "Each item shows name, price, veg/non-veg badge, and WhatsApp order button",
+        "Veg badge is green, Non-Veg badge is red",
+        "Category navigation allows jumping to each section",
+        "WhatsApp order button opens a WhatsApp chat link"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Menu.tsx",
+          "operation": "create",
+          "description": "Create the Menu page component with 14 categories: Pizza, Chinese Starters, Continental Starters, Fried Rice, Noodles, Pasta, Burgers, Wraps, Shakes, Mojitos, Ice Tea, Fresh Juice, Luss Sip, Fizzy Drinks. Each category should contain representative sample menu items (hardcoded) with item name, price, a Veg badge (green) or Non-Veg badge (red), and an 'Order on WhatsApp' button that opens a WhatsApp chat link with a pre-filled message. Implement sticky or scrollable category tabs that allow users to jump to each category section. Use the generated category images: frontend/public/assets/generated/pizza-category.dim_400x300.png, frontend/public/assets/generated/chinese-starters-category.dim_400x300.png, frontend/public/assets/generated/shakes-category.dim_400x300.png, frontend/public/assets/generated/noodles-category.dim_400x300.png, frontend/public/assets/generated/burgers-category.dim_400x300.png, frontend/public/assets/generated/juice-mojito-category.dim_400x300.png as category headers or decorative images."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and register the Menu page component. Add a route for '/menu' that renders the Menu component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build About page with story, mission, local focus, cafe interior photos, and owner message",
+      "acceptanceCriteria": [
+        "About page renders with story, mission, and local focus sections",
+        "Owner message section is present",
+        "Interior photo placeholders are shown using generated images"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "create",
+          "description": "Create the About page component with: (1) A story section about Flavour of Spices written warmly about a local cafe in Surathkal serving shakes, pizza, and Chinese food. (2) A mission statement. (3) A local focus section emphasizing community roots near NITK and Mangaluru. (4) Cafe interior photo slots using the generated image frontend/public/assets/generated/cafe-interior.dim_900x600.png. (5) An optional owner message section with warm, trustworthy tone. Use consistent dark background and gold accent theme."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and register the About page component. Add a route for '/about' that renders the About component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build Contact page with phone, WhatsApp, map, address, hours, and contact form that submits to backend",
+      "acceptanceCriteria": [
+        "Phone number is a clickable tel: link",
+        "WhatsApp button opens a WhatsApp chat",
+        "Google Maps embed renders for the Surathkal address",
+        "Address and business hours are displayed",
+        "Contact form accepts Name, Phone, Message and submits successfully",
+        "Submitted form data is stored in the backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create the Contact page component with: (1) A clickable phone number link using tel: protocol. (2) A WhatsApp chat button that opens WhatsApp. (3) A Google Maps embed iframe targeting Surathkal, Mangaluru, Karnataka 575014. (4) Full address display: Surathkal, Mangaluru, Karnataka 575014. (5) Business hours: 11 AM – 11 PM Daily. (6) A contact form with fields: Name (text input), Phone (tel input), Message (textarea), and a Submit button. On form submission, call the backend submitMessage method with name, phone, and message. Show a success message after successful submission. Handle errors gracefully."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and register the Contact page component. Add a route for '/contact' that renders the Contact component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement sticky mobile bottom bar with Call Now and WhatsApp buttons, plus floating WhatsApp button visible site-wide",
+      "acceptanceCriteria": [
+        "Sticky bottom bar is fixed to the bottom on mobile screens",
+        "Sticky bar contains 'Call Now' and 'WhatsApp' buttons",
+        "Call Now button triggers a tel: call",
+        "WhatsApp button opens a WhatsApp chat",
+        "Floating WhatsApp button appears on all pages and all screen sizes at bottom-right"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MobileBottomBar.tsx",
+          "operation": "create",
+          "description": "Create a MobileBottomBar component that renders a sticky bottom bar visible only on mobile viewports (use Tailwind responsive classes like 'block md:hidden'). The bar should contain two buttons: 'Call Now' (tel: link) and 'WhatsApp' (WhatsApp chat link). Style with gold accent for buttons. Position fixed to the bottom of the viewport."
+        },
+        {
+          "path": "frontend/src/components/FloatingWhatsAppButton.tsx",
+          "operation": "create",
+          "description": "Create a FloatingWhatsAppButton component that renders a circular WhatsApp icon button fixed to the bottom-right corner of the viewport. The button should be visible on all screen sizes and link to a WhatsApp chat. Use gold accent or green WhatsApp color for styling. Ensure z-index is high enough to stay on top of other content."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import MobileBottomBar and FloatingWhatsAppButton components. Render both components at the root level of the App so they appear on all pages. Place them outside the route switch so they persist across page navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add Reserve a Table form accessible from Home page CTA, submitting reservation data to backend",
+      "acceptanceCriteria": [
+        "Reserve Table form has Name, Phone, Date, Time, Guests fields",
+        "Form can be triggered from Home page CTA button",
+        "Submitted reservation data is saved in the backend",
+        "User receives a success confirmation message after submitting"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ReserveTableForm.tsx",
+          "operation": "create",
+          "description": "Create a ReserveTableForm component with fields: Name (text input), Phone (tel input), Date (date input), Time (time input), Number of Guests (number input), and a Submit button. On form submission, call the backend submitReservation method with name, phone, date, time, and numGuests (convert guests to bigint). Show a success confirmation message after successful submission. Handle errors gracefully. The form can be rendered as a modal or inline section."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Import the ReserveTableForm component. Wire the 'Book a Table' CTA buttons in the hero section and final CTA section to trigger the ReserveTableForm (either open a modal or scroll to an inline form section). Ensure the form is accessible from the Home page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Implement site navigation header with logo, page links, phone number, and responsive mobile hamburger menu",
+      "acceptanceCriteria": [
+        "Header shows brand name and navigation links",
+        "Phone number in header is a clickable tel: link",
+        "On mobile, navigation collapses into a hamburger menu",
+        "Navigation is consistent across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create a Header component with the Flavour of Spices logo/name (use the generated logo image frontend/public/assets/generated/fos-logo.dim_400x200.png), navigation links to Home (/), Menu (/menu), About (/about), and Contact (/contact), and a clickable phone number (tel: link). Use gold accent for active/hover states. On mobile viewports, collapse the navigation into a hamburger menu icon that toggles a mobile menu overlay. Ensure the header is responsive and consistent with the dark background and gold accent theme."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import the Header component. Render the Header component at the top level of the App so it appears on all pages. Place it above the route switch."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Add SEO meta tags to each page, LocalBusiness JSON-LD schema on Home page, and descriptive ALT tags for all food images",
+      "acceptanceCriteria": [
+        "Each page has a unique meta title and description",
+        "Target keywords appear in relevant headings and meta tags",
+        "LocalBusiness JSON-LD schema is present on the Home page",
+        "All food images have descriptive alt attributes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add a Helmet or document head block to set unique meta title (e.g., 'Flavour of Spices - Best Cafe in Surathkal for Pizza, Shakes & Chinese'), meta description targeting keywords: 'best cafe in Surathkal', 'best pizza in Surathkal', 'Chinese restaurant Surathkal', 'cafe near NITK', 'family restaurant in Mangaluru'. Add a LocalBusiness JSON-LD schema markup script block in the head with name ('Flavour of Spices'), address (Surathkal, Mangaluru, Karnataka 575014), phone (placeholder), hours (11 AM – 11 PM Daily), and price range (₹200–400). Ensure the hero image and all food images have descriptive alt attributes (e.g., 'Vibrant spread of pizza, milkshakes, and noodles at Flavour of Spices')."
+        },
+        {
+          "path": "frontend/src/pages/Menu.tsx",
+          "operation": "modify",
+          "description": "Add a Helmet or document head block to set unique meta title (e.g., 'Menu - Flavour of Spices | Pizza, Chinese, Shakes in Surathkal') and meta description targeting menu-related keywords. Ensure all category images have descriptive alt attributes (e.g., 'Gourmet pizza with melted cheese at Flavour of Spices', 'Chinese starters platter with momos and spring rolls')."
+        },
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "modify",
+          "description": "Add a Helmet or document head block to set unique meta title (e.g., 'About Us - Flavour of Spices | Local Cafe in Surathkal') and meta description emphasizing local community focus and mission. Ensure the cafe interior image has a descriptive alt attribute (e.g., 'Cozy cafe interior with warm lighting at Flavour of Spices, Surathkal')."
+        },
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "modify",
+          "description": "Add a Helmet or document head block to set unique meta title (e.g., 'Contact Us - Flavour of Spices | Reserve a Table in Surathkal') and meta description with contact-related keywords."
+        }
+      ]
+    }
+  ]
+}
